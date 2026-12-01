@@ -1,61 +1,79 @@
-# EarthCODE Hackathon Project Template
+# Oil Spill Detection on EarthCODE
 
-Template for starting ESA EarthCODE Hackathon project repositories. 
+This project is about turning INESC TEC's cloud-ready oil-spill detection
+Application Package (APKG) into an EarthCODE-compliant Open Science Catalog
+(OSC) record, running it through ZOO-Project-DRU, and publishing its outputs
+with traceable provenance.
 
-This repo is an example of how teams can structure their project repositories and format their project README.md file, but feel free to adapt as suits your needs.
+The workflow and challenges below reflect the team's project plan. This
+README will be updated with verified validation, execution, and result details
+as they become available.
 
-## Using this template
+## Workflow
 
-1. Click on the <img height="35" alt="Use This Template" src="https://github.com/user-attachments/assets/ad4780eb-91f7-40f7-9ed8-8146972bad97" /> button in the top right of this page and choose "Create a New Repository".
-2. On the next page, choose `esa-earthcode-hackathon` in the "Owner" dropdown menu.
-3. Give the repository a name using the pattern `eh26_proj_[project-name]` (e.g., `eh26_proj_beautiful-ocean-data-cube`).
-4. Keep visibility as Public, and click "Create repository"
+1. **Select the application package** — use the INESC TEC oil-spill detection
+   workflow.
+2. **Validate the recipe** — check the Common Workflow Language (CWL) and
+   Earth Observation Application Package (EOAP) descriptions with their
+   validators.
+3. **Publish the tool** — use `cwl2ogcrecord` to create an OSC record and
+   check it against EarthCODE requirements.
+4. **Execute the workflow** — run it on ZOO-Project-DRU using the OGC API -
+   Processes interface.
+5. **Publish the results** — make the EOPF-compatible GeoZarr outputs
+   available together with their provenance.
 
-## Folder Structure
+## Provenance
 
-* `contributor_folders` (optional) Each contributor can make a folder here and 
-push their work here during the week. This will allow everyone to see each others work but prevent any merge conflicts. It is good if participants are new to collaborative coding.
-* `final_notebooks` When the team develops shared final notebooks, they 
-can be shared here. Make sure to communicate so that you limit merge conflicts.
-* `scripts` Shared scripts or functions can be added here.
-* `data` Shared dataset can be shared here. Note, do not put large datasets on GitHub. Speak to the organizers if you 
-need to share large datasets. Each team member can have a version of the dataset locally in the same folder to 
-preserve relative paths, but the dataset does not need to be added to git/GitHub (you can use `.gitignore`).
+For each run, the aim is to record **what ran, which input data it used, and
+which version was used**. The team is also investigating how to protect full
+provenance with a secure signature. Provenance signing is a design challenge,
+not a completed capability at this stage.
 
-You can start with a simple structure and as you progress you can refine it to contain more components. [Here](https://cookiecutter-data-science.drivendata.org/#directory-structure) is an example of a more elaborate structure for a data science project.
+## Tools and data
 
-## Project Name
+- **Application:** INESC TEC oil-spill detection APKG
+- **Validation:** CWL validator and EOAP validator
+- **Catalog record:** `cwl2ogcrecord` and the Open Science Catalog
+- **Execution:** ZOO-Project-DRU and OGC API - Processes
+- **Outputs:** EOPF-compatible GeoZarr
+- **Other tools mentioned in the project plan:** Apploy and EOPF GeoZarr
 
-## One-line Description
+The input dataset and the package's current compatibility with the latest
+ZOO-Project version still need to be documented. For reproducible runs, add
+the dataset name and access link, relevant version or acquisition details,
+and any licensing or access conditions here.
 
-## Collaborators
+## Current challenges and next steps
 
-| Name                | Role                |
-|---------------------|---------------------|
-| Participant 1       |  |
-| Participant 2       |  |
-| Participant 3       |  |
+- Make the APKG production-ready and compatible with the latest
+  ZOO-Project version.
+- Decide how to store and securely sign complete provenance.
+- Ensure that generated outputs are compatible with EOPF GeoZarr.
+- Select and document an example APKG, make it available, validate it, and
+  generate its OSC record.
+- Add verified execution details and result links after running the workflow.
 
+## Repository contents
 
+- `contributor_folders/` — individual team work and notebooks.
+- `final_notebooks/` — shared project notebooks.
+- `data/data.csv` — a small example CSV; it is not identified as oil-spill
+  input data.
 
-## Planning
+No deployment or run commands are documented yet. Add them here once the
+package, input data, and ZOO-Project execution setup are finalized.
 
-* Initial idea: "short description"
-* Ideation Slide: Add link
-* Slack channel: eh26_proj-name
-* Final presentation: Add link
+## Team
 
-## Background
+| Name | Affiliation / role |
+|---|---|
+| João Campos | INESC TEC, project lead |
+| Gérald Fenoy | GeoLabs |
+| Fabrice Brito | Team member |
+| Simone Tripodi | Terradue |
 
-## Goals
+## Project links
 
-## Datasets
-
-## Workflow/Roadmap
-
-## Results/Findings
-
-## Lessons Learned
-
-## References
-
+- **Slack:** `#eh26_proj_apkg_osc`
+- **GitHub:** [esa-earthcode-hackathon/eh26_proj_apkg_osc](https://github.com/esa-earthcode-hackathon/eh26_proj_apkg_osc)
