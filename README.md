@@ -70,7 +70,7 @@ package, input data, and ZOO-Project execution setup are finalized.
 |---|---|
 | João Campos | INESC TEC, project lead |
 | Gérald Fenoy | GeoLabs |
-| Fabrice Brito | Team member |
+| Fabrice Brito | Terradue |
 | Simone Tripodi | Terradue |
 
 ## Project links
